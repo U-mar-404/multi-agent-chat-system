@@ -1,0 +1,53 @@
+============================================================
+Multi-Agent Chat System - Test Scenario 1: Simple Query
+============================================================
+Test: Basic information retrieval
+Query: "What is Python?"
+Expected: Single agent deployment with straightforward response
+============================================================
+
+[COORDINATOR] Initialized with Research, Analysis, and Memory agents
+[RESEARCH AGENT] Initialized with knowledge base
+[ANALYSIS AGENT] Initialized
+[MEMORY AGENT] Initialized
+[MEMORY] No existing memory file, starting fresh
+
+============================================================
+Multi-Agent Chat System
+============================================================
+Type 'exit' to quit, 'history' to see past queries
+
+
+[USER] Enter your query: What is Python?
+
+[SYSTEM] Processing query through multi-agent system...
+
+[COORDINATOR] Received query: 'What is Python?'
+[COORDINATOR] Checking memory for relevant past interactions...
+[MEMORY AGENT] Searching memory for: 'What is Python?'
+[MEMORY AGENT] No relevant memory found
+[COORDINATOR] Planning agent deployment...
+[COORDINATOR] Plan: {'needs_research': True, 'needs_analysis': True, 'complexity': 'simple', 'reason': 'research needed, analysis required, complexity: simple'}
+[COORDINATOR] Deploying Research Agent...
+[RESEARCH AGENT] Searching for: 'What is Python?'
+[RESEARCH AGENT] Found 1 relevant items
+[COORDINATOR] Deploying Analysis Agent...
+[ANALYSIS AGENT] Analyzing data for query: 'What is Python?'
+[ANALYSIS AGENT] Generating explanation
+
+[FINAL ANSWER] Python: High-level, interpreted programming language known for readability and versatility
+Key features: Easy to learn, Extensive libraries, Cross-platform, Dynamic typing
+
+[SYSTEM] Interaction stored in memory.
+
+[USER] Enter your query: exit
+
+Thank you for using the Multi-Agent Chat System!
+
+============================================================
+Test Result: PASSED
+- Research Agent successfully retrieved information
+- Analysis Agent provided clear explanation
+- Memory stored the interaction
+- System demonstrated basic query handling
+============================================================

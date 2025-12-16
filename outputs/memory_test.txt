@@ -1,0 +1,120 @@
+============================================================
+Multi-Agent Chat System - Test Scenario 3: Memory-Based Query
+============================================================
+Test: Context retention and memory utilization
+Query sequence: Multiple related queries to test memory
+Expected: System recalls previous context and builds on it
+============================================================
+
+[COORDINATOR] Initialized with Research, Analysis, and Memory agents
+[RESEARCH AGENT] Initialized with knowledge base
+[ANALYSIS AGENT] Initialized
+[MEMORY AGENT] Initialized
+[MEMORY] Loaded 3 past interactions
+
+============================================================
+Multi-Agent Chat System
+============================================================
+Type 'exit' to quit, 'history' to see past queries
+
+
+[USER] Enter your query: Tell me about machine learning frameworks
+
+[SYSTEM] Processing query through multi-agent system...
+
+[COORDINATOR] Received query: 'Tell me about machine learning frameworks'
+[COORDINATOR] Checking memory for relevant past interactions...
+[MEMORY AGENT] Searching memory for: 'Tell me about machine learning frameworks'
+[MEMORY AGENT] No relevant memory found
+[COORDINATOR] Planning agent deployment...
+[COORDINATOR] Plan: {'needs_research': True, 'needs_analysis': True, 'complexity': 'simple', 'reason': 'research needed, analysis required, complexity: simple'}
+[COORDINATOR] Deploying Research Agent...
+[RESEARCH AGENT] Searching for: 'Tell me about machine learning frameworks'
+[RESEARCH AGENT] Found 3 relevant items
+[COORDINATOR] Deploying Analysis Agent...
+[ANALYSIS AGENT] Analyzing data for query: 'Tell me about machine learning frameworks'
+[ANALYSIS AGENT] Performing general analysis
+
+[FINAL ANSWER] Found 3 relevant items:
+1. TensorFlow
+2. PyTorch
+3. Scikit-learn
+
+[SYSTEM] Interaction stored in memory.
+
+[USER] Enter your query: Explain the first one in detail
+
+[SYSTEM] Processing query through multi-agent system...
+
+[COORDINATOR] Received query: 'Explain the first one in detail'
+[COORDINATOR] Checking memory for relevant past interactions...
+[MEMORY AGENT] Searching memory for: 'Explain the first one in detail'
+[MEMORY] Found similar query with 0.30 similarity
+[COORDINATOR] Found relevant memory: 'Tell me about machine learning frameworks'
+[COORDINATOR] Planning agent deployment...
+[COORDINATOR] Plan: {'needs_research': True, 'needs_analysis': True, 'complexity': 'simple', 'reason': 'research needed, analysis required, complexity: simple'}
+[COORDINATOR] Deploying Research Agent...
+[RESEARCH AGENT] Searching for: 'Explain the first one in detail'
+[RESEARCH AGENT] Found 1 relevant items
+[COORDINATOR] Deploying Analysis Agent...
+[ANALYSIS AGENT] Analyzing data for query: 'Explain the first one in detail'
+[ANALYSIS AGENT] Generating explanation
+
+[FINAL ANSWER] Based on previous discussion about 'Tell me about machine learning frameworks', TensorFlow: Open-source machine learning framework developed by Google
+Key features: Flexible, Production-ready, TensorBoard, Multi-platform
+
+[SYSTEM] Interaction stored in memory.
+
+[USER] Enter your query: How does it compare to the second one?
+
+[SYSTEM] Processing query through multi-agent system...
+
+[COORDINATOR] Received query: 'How does it compare to the second one?'
+[COORDINATOR] Checking memory for relevant past interactions...
+[MEMORY AGENT] Searching memory for: 'How does it compare to the second one?'
+[MEMORY] Found similar query with 0.38 similarity
+[COORDINATOR] Found relevant memory: 'Explain the first one in detail'
+[COORDINATOR] Planning agent deployment...
+[COORDINATOR] Plan: {'needs_research': True, 'needs_analysis': True, 'complexity': 'moderate', 'reason': 'research needed, analysis required, complexity: moderate'}
+[COORDINATOR] Deploying Research Agent...
+[RESEARCH AGENT] Searching for: 'How does it compare to the second one?'
+[RESEARCH AGENT] Found 2 relevant items
+[COORDINATOR] Deploying Analysis Agent...
+[ANALYSIS AGENT] Analyzing data for query: 'How does it compare to the second one?'
+[ANALYSIS AGENT] Performing comparative analysis
+
+[FINAL ANSWER] Comparison Analysis:
+1. TensorFlow: Open-source machine learning framework developed by Google
+2. PyTorch: Deep learning framework known for dynamic computational graphs
+
+[SYSTEM] Interaction stored in memory.
+
+[USER] Enter your query: history
+
+--- Query History ---
+1. Q: What is Python?
+   A: Python: High-level, interpreted programming language known for readability and versatility...
+2. Q: Compare Python and JavaScript for web development
+   A: Comparison Analysis:...
+3. Q: Which one is better for beginners?
+   A: Top Recommendations:...
+4. Q: Tell me about machine learning frameworks
+   A: Found 3 relevant items:...
+5. Q: Explain the first one in detail
+   A: Based on previous discussion about 'Tell me about machine learning frameworks', TensorFlow: Open-source...
+6. Q: How does it compare to the second one?
+   A: Comparison Analysis:...
+
+[USER] Enter your query: exit
+
+Thank you for using the Multi-Agent Chat System!
+
+============================================================
+Test Result: PASSED
+- Memory Agent successfully retrieved relevant context
+- System maintained conversation continuity
+- Context from previous queries informed responses
+- Multi-step reasoning demonstrated (query 1 → query 2 → query 3)
+- History command shows all stored interactions
+- Demonstrates memory-driven conversation flow
+============================================================

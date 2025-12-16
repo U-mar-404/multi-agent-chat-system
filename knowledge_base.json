@@ -1,0 +1,573 @@
+{
+    "neural_networks": [
+        {
+            "name": "Convolutional Neural Networks",
+            "description": "Deep learning architecture specialized for processing grid-like data such as images and visual inputs.",
+            "rating": 9.5,
+            "keywords": [
+                "cnn",
+                "neural network",
+                "vision",
+                "image",
+                "deep learning",
+                "computer vision"
+            ],
+            "features": [
+                "Spatial hierarchy learning",
+                "Translation invariance",
+                "Pooling layers",
+                "High computational cost for training"
+            ]
+        },
+        {
+            "name": "Recurrent Neural Networks",
+            "description": "Neural networks designed for sequential data where outputs depend on previous computations, often used in NLP and time series.",
+            "rating": 8.5,
+            "keywords": [
+                "rnn",
+                "neural network",
+                "sequence",
+                "time series",
+                "nlp",
+                "text"
+            ],
+            "features": [
+                "Temporal dependency processing",
+                "Vanishing gradient problem",
+                "Sequential processing",
+                "Variable input length support"
+            ]
+        },
+        {
+            "name": "Generative Adversarial Networks",
+            "description": "A framework where two neural networks, a generator and a discriminator, contest with each other to generate new, synthetic instances of data.",
+            "rating": 9.2,
+            "keywords": [
+                "gan",
+                "generative",
+                "neural network",
+                "image generation",
+                "synthetic data"
+            ],
+            "features": [
+                "Unsupervised learning",
+                "Zero-sum game architecture",
+                "High quality image generation",
+                "Training instability"
+            ]
+        },
+        {
+            "name": "Transformers",
+            "description": "A deep learning model that adopts the mechanism of self-attention, differentially weighting the significance of each part of the input data.",
+            "rating": 9.8,
+            "keywords": [
+                "transformer",
+                "attention",
+                "nlp",
+                "bert",
+                "gpt",
+                "llm"
+            ],
+            "features": [
+                "Self-attention mechanism",
+                "Parallelization capability",
+                "Scalability to massive datasets",
+                "Foundation for modern LLMs"
+            ]
+        }
+    ],
+    "reinforcement_learning": [
+        {
+            "name": "Q Learning",
+            "description": "A model-free reinforcement learning algorithm to learn the value of an action in a particular state.",
+            "rating": 8.5,
+            "keywords": [
+                "q-learning",
+                "rl",
+                "reinforcement learning",
+                "model-free"
+            ],
+            "features": [
+                "Off-policy learning",
+                "Value-based approach",
+                "Exploration vs exploitation trade-off",
+                "Suffers in continuous action spaces"
+            ]
+        },
+        {
+            "name": "Proximal Policy Optimization",
+            "description": "A policy gradient method for reinforcement learning which alternates between sampling data through interaction with the environment and optimizing a surrogate objective function.",
+            "rating": 9.4,
+            "keywords": [
+                "ppo",
+                "policy gradient",
+                "rl",
+                "reinforcement learning",
+                "openai"
+            ],
+            "features": [
+                "Stable training",
+                "Simpler to implement than TRPO",
+                "Sample efficiency",
+                "Continuous control support"
+            ]
+        },
+        {
+            "name": "Deep Q Networks",
+            "description": "Combines Q-Learning with deep neural networks to handle high-dimensional state spaces like video game pixels.",
+            "rating": 9.0,
+            "keywords": [
+                "dqn",
+                "deep learning",
+                "rl",
+                "neural network",
+                "atari"
+            ],
+            "features": [
+                "Experience replay buffer",
+                "Target networks for stability",
+                "High performance on discrete action spaces",
+                "Can diverge on some non-linear approximations"
+            ]
+        }
+    ],
+    "cloud_technologies": [
+        {
+            "name": "Kubernetes",
+            "description": "Open-source container orchestration system for automating software deployment, scaling, and management.",
+            "rating": 9.6,
+            "keywords": [
+                "kubernetes",
+                "k8s",
+                "container",
+                "orchestration",
+                "cloud",
+                "devops"
+            ],
+            "features": [
+                "Automated rollouts and rollbacks",
+                "Service discovery and load balancing",
+                "Self-healing",
+                "Secret and configuration management"
+            ]
+        },
+        {
+            "name": "Docker",
+            "description": "Platform designed to help developers build, share, and run modern applications using containers.",
+            "rating": 9.8,
+            "keywords": [
+                "docker",
+                "container",
+                "virtualization",
+                "devops",
+                "deployment"
+            ],
+            "features": [
+                "Lightweight virtualization",
+                "Standardized packaging",
+                "Isolation",
+                "portability"
+            ]
+        },
+        {
+            "name": "Terraform",
+            "description": "Infrastructure as code software tool that provides a consistent CLI workflow to manage hundreds of cloud services.",
+            "rating": 9.3,
+            "keywords": [
+                "terraform",
+                "iac",
+                "infrastructure",
+                "cloud",
+                "automation"
+            ],
+            "features": [
+                "Declarative configuration files",
+                "Execution plans",
+                "Resource graph",
+                "Cloud-agnostic support"
+            ]
+        }
+    ],
+    "ai_concepts": [
+        {
+            "name": "Retrieval Augmented Generation",
+            "description": "Technique that optimizes the output of an LLM by referencing an authoritative knowledge base outside its training data.",
+            "rating": 9.5,
+            "keywords": [
+                "rag",
+                "llm",
+                "search",
+                "retrieval",
+                "generation"
+            ],
+            "features": [
+                "Reduces hallucinations",
+                "Access to private data",
+                "Up-to-date information",
+                "Cost-effective compared to fine-tuning"
+            ]
+        },
+        {
+            "name": "Fine-Tuning",
+            "description": "The process of taking a pre-trained model and training it further on a specific dataset to specialize it.",
+            "rating": 8.8,
+            "keywords": [
+                "fine-tuning",
+                "training",
+                "transfer learning",
+                "model adaptation"
+            ],
+            "features": [
+                "Specialized performance",
+                "Requires labeled data",
+                "Catastrophic forgetting risk",
+                "Resource intensive"
+            ]
+        }
+    ],
+    "programming_languages": [
+        {
+            "name": "Python",
+            "description": "High-level, interpreted programming language known for readability and versatility",
+            "rating": 9.5,
+            "keywords": [
+                "python",
+                "programming",
+                "language",
+                "scripting"
+            ],
+            "features": [
+                "Easy to learn",
+                "Extensive libraries",
+                "Cross-platform",
+                "Dynamic typing"
+            ]
+        },
+        {
+            "name": "JavaScript",
+            "description": "Dynamic programming language primarily used for web development",
+            "rating": 9.0,
+            "keywords": [
+                "javascript",
+                "js",
+                "web",
+                "programming"
+            ],
+            "features": [
+                "Web integration",
+                "Asynchronous programming",
+                "Large ecosystem",
+                "Versatile"
+            ]
+        },
+        {
+            "name": "Java",
+            "description": "Object-oriented language designed for portability across platforms",
+            "rating": 8.5,
+            "keywords": [
+                "java",
+                "programming",
+                "oop",
+                "enterprise"
+            ],
+            "features": [
+                "Platform independent",
+                "Strong typing",
+                "Rich API",
+                "Multithreading"
+            ]
+        },
+        {
+            "name": "C++",
+            "description": "High-performance language with low-level memory manipulation",
+            "rating": 8.0,
+            "keywords": [
+                "c++",
+                "cpp",
+                "programming",
+                "performance"
+            ],
+            "features": [
+                "High performance",
+                "System programming",
+                "Object-oriented",
+                "Memory control"
+            ]
+        }
+    ],
+    "databases": [
+        {
+            "name": "PostgreSQL",
+            "description": "Advanced open-source relational database with strong standards compliance",
+            "rating": 9.0,
+            "keywords": [
+                "postgresql",
+                "postgres",
+                "database",
+                "sql",
+                "relational"
+            ],
+            "features": [
+                "ACID compliant",
+                "Extensible",
+                "Advanced features",
+                "Open source"
+            ]
+        },
+        {
+            "name": "MongoDB",
+            "description": "Document-oriented NoSQL database for flexible, scalable data storage",
+            "rating": 8.5,
+            "keywords": [
+                "mongodb",
+                "mongo",
+                "database",
+                "nosql",
+                "document"
+            ],
+            "features": [
+                "Schema flexibility",
+                "Horizontal scaling",
+                "JSON-like documents",
+                "High performance"
+            ]
+        },
+        {
+            "name": "Redis",
+            "description": "In-memory data structure store used as database, cache, and message broker",
+            "rating": 9.0,
+            "keywords": [
+                "redis",
+                "cache",
+                "database",
+                "memory",
+                "key-value"
+            ],
+            "features": [
+                "Very fast",
+                "In-memory storage",
+                "Data structures",
+                "Pub/Sub support"
+            ]
+        }
+    ],
+    "frameworks": [
+        {
+            "name": "Django",
+            "description": "High-level Python web framework that encourages rapid development",
+            "rating": 9.0,
+            "keywords": [
+                "django",
+                "python",
+                "web",
+                "framework"
+            ],
+            "features": [
+                "Batteries included",
+                "ORM",
+                "Admin interface",
+                "Security features"
+            ]
+        },
+        {
+            "name": "React",
+            "description": "JavaScript library for building user interfaces with component-based architecture",
+            "rating": 9.5,
+            "keywords": [
+                "react",
+                "javascript",
+                "frontend",
+                "ui",
+                "library"
+            ],
+            "features": [
+                "Component-based",
+                "Virtual DOM",
+                "Large ecosystem",
+                "Declarative"
+            ]
+        },
+        {
+            "name": "Flask",
+            "description": "Lightweight Python web framework with minimal dependencies",
+            "rating": 8.5,
+            "keywords": [
+                "flask",
+                "python",
+                "web",
+                "framework",
+                "micro"
+            ],
+            "features": [
+                "Lightweight",
+                "Flexible",
+                "Easy to learn",
+                "Extensible"
+            ]
+        }
+    ],
+    "cloud_platforms": [
+        {
+            "name": "AWS",
+            "description": "Amazon Web Services - comprehensive cloud computing platform",
+            "rating": 9.5,
+            "keywords": [
+                "aws",
+                "amazon",
+                "cloud",
+                "platform"
+            ],
+            "features": [
+                "Comprehensive services",
+                "Global infrastructure",
+                "Mature platform",
+                "Wide adoption"
+            ]
+        },
+        {
+            "name": "Google Cloud Platform",
+            "description": "Cloud computing services by Google with strong data analytics capabilities",
+            "rating": 9.0,
+            "keywords": [
+                "gcp",
+                "google",
+                "cloud",
+                "platform"
+            ],
+            "features": [
+                "Data analytics",
+                "Machine learning",
+                "Global network",
+                "Kubernetes native"
+            ]
+        },
+        {
+            "name": "Azure",
+            "description": "Microsoft's cloud platform with strong enterprise integration",
+            "rating": 9.0,
+            "keywords": [
+                "azure",
+                "microsoft",
+                "cloud",
+                "platform"
+            ],
+            "features": [
+                "Enterprise integration",
+                "Hybrid cloud",
+                "Comprehensive services",
+                "Windows support"
+            ]
+        }
+    ],
+    "machine_learning": [
+        {
+            "name": "TensorFlow",
+            "description": "Open-source machine learning framework developed by Google",
+            "rating": 9.0,
+            "keywords": [
+                "tensorflow",
+                "ml",
+                "machine learning",
+                "deep learning",
+                "ai"
+            ],
+            "features": [
+                "Flexible",
+                "Production-ready",
+                "TensorBoard",
+                "Multi-platform"
+            ]
+        },
+        {
+            "name": "PyTorch",
+            "description": "Deep learning framework known for dynamic computational graphs",
+            "rating": 9.0,
+            "keywords": [
+                "pytorch",
+                "ml",
+                "machine learning",
+                "deep learning",
+                "ai"
+            ],
+            "features": [
+                "Dynamic graphs",
+                "Pythonic",
+                "Research-friendly",
+                "Strong community"
+            ]
+        },
+        {
+            "name": "Scikit-learn",
+            "description": "Machine learning library for Python with simple and efficient tools",
+            "rating": 8.5,
+            "keywords": [
+                "sklearn",
+                "scikit",
+                "ml",
+                "machine learning"
+            ],
+            "features": [
+                "Easy to use",
+                "Well-documented",
+                "Classical ML algorithms",
+                "Python integration"
+            ]
+        }
+    ],
+    "general_knowledge": [
+        {
+            "name": "Artificial Intelligence",
+            "description": "The simulation of human intelligence in machines programmed to think and learn",
+            "rating": 10,
+            "keywords": [
+                "ai",
+                "artificial intelligence",
+                "machine learning",
+                "deep learning"
+            ],
+            "features": [
+                "Learning capability",
+                "Problem solving",
+                "Pattern recognition",
+                "Automation"
+            ]
+        },
+        {
+            "name": "Cloud Computing",
+            "description": "Delivery of computing services over the internet including servers, storage, and applications",
+            "rating": 9.5,
+            "keywords": [
+                "cloud",
+                "computing",
+                "internet",
+                "saas",
+                "paas",
+                "iaas"
+            ],
+            "features": [
+                "Scalability",
+                "Cost-effective",
+                "Accessibility",
+                "Flexibility"
+            ]
+        },
+        {
+            "name": "DevOps",
+            "description": "Set of practices combining software development and IT operations",
+            "rating": 9.0,
+            "keywords": [
+                "devops",
+                "development",
+                "operations",
+                "automation",
+                "ci/cd"
+            ],
+            "features": [
+                "Automation",
+                "Collaboration",
+                "Continuous delivery",
+                "Monitoring"
+            ]
+        }
+    ]
+}

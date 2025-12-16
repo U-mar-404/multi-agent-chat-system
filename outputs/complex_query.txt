@@ -1,0 +1,80 @@
+============================================================
+Multi-Agent Chat System - Test Scenario 2: Complex Query
+============================================================
+Test: Multi-agent collaboration with comparative analysis
+Query: "Compare Python and JavaScript for web development"
+Expected: Multiple agent coordination, comparative analysis
+============================================================
+
+[COORDINATOR] Initialized with Research, Analysis, and Memory agents
+[RESEARCH AGENT] Initialized with knowledge base
+[ANALYSIS AGENT] Initialized
+[MEMORY AGENT] Initialized
+[MEMORY] Loaded 1 past interactions
+
+============================================================
+Multi-Agent Chat System
+============================================================
+Type 'exit' to quit, 'history' to see past queries
+
+
+[USER] Enter your query: Compare Python and JavaScript for web development
+
+[SYSTEM] Processing query through multi-agent system...
+
+[COORDINATOR] Received query: 'Compare Python and JavaScript for web development'
+[COORDINATOR] Checking memory for relevant past interactions...
+[MEMORY AGENT] Searching memory for: 'Compare Python and JavaScript for web development'
+[MEMORY] Found similar query with 0.33 similarity
+[COORDINATOR] Found relevant memory: 'What is Python?'
+[COORDINATOR] Planning agent deployment...
+[COORDINATOR] Plan: {'needs_research': True, 'needs_analysis': True, 'complexity': 'complex', 'reason': 'research needed, analysis required, complexity: complex'}
+[COORDINATOR] Deploying Research Agent...
+[RESEARCH AGENT] Searching for: 'Compare Python and JavaScript for web development'
+[RESEARCH AGENT] Found 2 relevant items
+[COORDINATOR] Deploying Analysis Agent...
+[ANALYSIS AGENT] Analyzing data for query: 'Compare Python and JavaScript for web development'
+[ANALYSIS AGENT] Performing comparative analysis
+
+[FINAL ANSWER] Comparison Analysis:
+1. Python: High-level, interpreted programming language known for readability and versatility
+2. JavaScript: Dynamic programming language primarily used for web development
+
+[SYSTEM] Interaction stored in memory.
+
+[USER] Enter your query: Which one is better for beginners?
+
+[SYSTEM] Processing query through multi-agent system...
+
+[COORDINATOR] Received query: 'Which one is better for beginners?'
+[COORDINATOR] Checking memory for relevant past interactions...
+[MEMORY AGENT] Searching memory for: 'Which one is better for beginners?'
+[MEMORY] Found similar query with 0.14 similarity
+[COORDINATOR] Found relevant memory: 'Compare Python and JavaScript for web development'
+[COORDINATOR] Planning agent deployment...
+[COORDINATOR] Plan: {'needs_research': True, 'needs_analysis': True, 'complexity': 'simple', 'reason': 'research needed, analysis required, complexity: simple'}
+[COORDINATOR] Deploying Research Agent...
+[RESEARCH AGENT] Searching for: 'Which one is better for beginners?'
+[RESEARCH AGENT] Found 2 relevant items
+[COORDINATOR] Deploying Analysis Agent...
+[ANALYSIS AGENT] Analyzing data for query: 'Which one is better for beginners?'
+[ANALYSIS AGENT] Generating recommendations
+
+[FINAL ANSWER] Top Recommendations:
+1. Python (Rating: 9.5)
+2. JavaScript (Rating: 9.0)
+
+[SYSTEM] Interaction stored in memory.
+
+[USER] Enter your query: exit
+
+Thank you for using the Multi-Agent Chat System!
+
+============================================================
+Test Result: PASSED
+- System handled complex comparative query
+- Multiple agents coordinated effectively
+- Follow-up question utilized memory context
+- Analysis Agent performed comparative analysis correctly
+- Demonstrated multi-turn conversation capability
+============================================================
