@@ -1,126 +1,112 @@
-# Multi-Agent Chat System
+# Multi-Agent Mission Control
 
-A lightweight multi-agent reasoning system demonstrating task decomposition, agent coordination, and memory reuse for academic demonstration purposes.
+A minimal, rubric-aligned **multi-agent chat prototype** where a **Coordinator** plans and orchestrates three specialized agents (**Research, Analysis, Memory**) to answer user questions with **traceable collaboration** and **context-aware memory reuse**.
 
-## System Architecture
+This project is designed for academic demonstration of:
+- Agent role separation  
+- Inter-agent coordination  
+- Structured memory with retrieval  
+- Adaptive routing based on task complexity  
+- Transparent reasoning and execution traces  
 
-### Overview
-This project implements a collaborative multi-agent system where specialized agents work together to answer user queries. The system demonstrates:
-- **Task Decomposition**: Breaking complex queries into manageable subtasks
-- **Agent Coordination**: Structured communication through a central Coordinator
-- **Memory Reuse**: Storing and retrieving past interactions for context
-- **Traceable Reasoning**: Detailed logging of each agent's decisions
+---
 
-### Agent Roles
+## What This System Does
 
-1. **Coordinator Agent** (`agents.py`)
-   - Routes queries to appropriate specialized agents
-   - Orchestrates multi-agent collaboration
-   - Manages overall workflow and response synthesis
+When a user submits a query, the system behaves like a coordinated team:
 
-2. **Research Agent** (`agents.py`)
-   - Retrieves information from the knowledge base
-   - Simulates web search functionality
-   - Returns relevant data based on query keywords
+1. The **Coordinator** inspects the query and determines its complexity.
+2. The **Memory Agent** checks whether similar topics were discussed earlier.
+3. The **Research Agent** retrieves relevant information from a mock knowledge base.
+4. The **Analysis Agent** reasons over retrieved data and produces insights.
+5. The **Coordinator** synthesizes the final response and stores useful findings in memory.
 
-3. **Analysis Agent** (`agents.py`)
-   - Processes retrieved information
-   - Performs comparative analysis, recommendations, and explanations
-   - Synthesizes insights from multiple data sources
+This design emphasizes **explainability and collaboration** instead of single-step answers.
 
-4. **Memory Agent** (`agents.py`)
-   - Searches past interactions for relevant context
-   - Enables the system to learn from previous conversations
-   - Uses similarity-based search to find related queries
+---
 
-5. **Query Planner** (`planner.py`)
-   - Analyzes query complexity
-   - Determines which agents are needed
-   - Creates execution plans for the Coordinator
+## Agent Roles and Responsibilities
 
-### System Components
+### Coordinator / Manager
+**Files:** `planner.py`, `agents.py`, `agents_ui.py`
 
-- **Main Entry Point** (`main.py`): User interface and system initialization
-- **Memory System** (`memory.py`): Persistent storage and retrieval of interactions
-- **Knowledge Base** (`knowledge_base.json`): Mock data for research operations
+- Receives user queries
+- Determines task complexity
+- Plans agent execution order
+- Handles dependencies and fallbacks
+- Merges outputs into a final response
+- Updates system memory with learned information
 
-## Installation & Setup
+---
 
-### Prerequisites
-- Python 3.8 or higher
-- Docker (optional, for containerized deployment)
+### Research Agent
+**Files:** `agents.py`, `agents_ui.py`
 
-### Local Setup
+- Searches a mock knowledge base (`knowledge_base.json`)
+- Simulates information retrieval
+- Returns structured findings with source metadata
+- Provides confidence scores for retrieved data
 
-1. **Clone or extract the project files**
+---
 
-2. **Install dependencies** (if any):
-   ```bash
-   pip install -r requirements.txt
-   ```
+### Analysis Agent
+**Files:** `agents.py`, `agents_ui.py`
 
-3. **Run the system**:
-   ```bash
-   python main.py
-   ```
+- Performs reasoning and comparisons
+- Generates summaries, recommendations, and trade-offs
+- Transforms raw facts into actionable insights
+- Assigns confidence to analytical conclusions
 
-### Docker Setup
+---
 
-1. **Build the Docker image**:
-   ```bash
-   docker build -t multi-agent-system .
-   ```
+### Memory Agent
+**Files:** `memory.py`
 
-2. **Run the container**:
-   ```bash
-   docker run -it multi-agent-system
-   ```
+- Stores conversation history and learned facts
+- Retrieves past discussions using similarity-based search
+- Prevents redundant work on repeated topics
+- Enables context-aware follow-up queries
 
-   Or use Docker Compose:
-   ```bash
-   docker-compose up
-   ```
+---
 
-## Usage
+## Memory Design
 
-### Basic Commands
+The system uses a lightweight persistent memory mechanism based on JSON storage.
 
-- **Ask a question**: Simply type your query and press Enter
-- **View history**: Type `history` to see past queries
-- **Exit**: Type `exit` to quit the system
+Each memory entry conceptually includes:
+- Timestamp
+- Topics and keywords
+- Source and provenance
+- Agent name
+- Confidence score
+- Query–response pair
 
-### Example Queries
+**Key files:**
+- `memory_storage.json` — persistent memory (generated at runtime)
+- `memory.py` — memory management and retrieval logic
 
-**Simple Query:**
-```
-What is Python?
-```
+---
 
-**Comparative Query:**
-```
-Compare Python and JavaScript
-```
+## Traceability and Reasoning
 
-**Recommendation Query:**
-```
-What is the best database for web applications?
-```
+Each interaction generates a trace showing:
+- Which agents were activated
+- The execution plan
+- Agent-level outputs
+- Confidence and fallback decisions
 
-**Multi-step Query:**
-```
-Tell me about machine learning frameworks and recommend the best one for beginners
-```
+This makes system behavior easy to audit and explain during evaluation.
 
-### Query Flow
+---
 
-1. User submits a query
-2. Coordinator receives the query and logs it
-3. Memory Agent searches for similar past interactions
-4. Query Planner analyzes complexity and determines needed agents
-5. Research Agent retrieves relevant data from knowledge base
-6. Analysis Agent processes data and generates insights
-7. Coordinator returns final answer to user
-8. Interaction is stored in memory for future reference
+## How to Run the System
+
+### Option 1: Console Mode
+
+Install dependencies:
+```bash
+pip install -r requirements.txt
+
 
 ## Project Structure
 
